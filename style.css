@@ -1,0 +1,200 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f4f7fc;
+    color:black;
+    transition:0.4s;
+}
+
+header{
+    background:maroon;
+    color:white;
+    padding:20px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:gold;
+}
+
+.hero{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:60px;
+    padding:80px;
+}
+
+.hero img{
+    width:250px;
+    height:250px;
+    border-radius:50%;
+    object-fit:cover;
+    box-shadow:0 8px 20px rgba(0,0,0,0.3);
+    transition:0.4s;
+}
+
+.hero img:hover{
+    transform:scale(1.05);
+}
+
+.hero-content h2{
+    color:maroon;
+    font-size:40px;
+}
+
+.hero-content p{
+    margin-top:15px;
+    font-size:18px;
+}
+
+.dark-mode .hero img:hover{
+    transform:scale(1.05);
+
+    box-shadow:
+    0 0 15px greenyellow,
+    0 0 30px greenyellow,
+    0 0 60px greenyellow;
+}
+
+button{
+    margin-top:15px;
+    padding:12px 25px;
+    border:none;
+    border-radius:8px;
+    background:white;
+    color:maroon;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:black;
+    color:white;
+    transform:translateY(-3px);
+}
+
+section{
+    padding:60px;
+}
+
+section h2{
+    color:maroon;
+    margin-bottom:20px;
+}
+
+.skills-container{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.skill-card{
+    background:white;
+    padding:20px 40px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+    transition:0.3s;
+}
+
+.skill-card:hover{
+    background:black;
+    color:white;
+    transform:translateY(-10px);
+}
+
+.dark-mode .skill-card:hover{
+    background:greenyellow;
+    color:black;
+    transform:translateY(-10px);
+    box-shadow:0 0 15px greenyellow;
+}
+
+.project-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.project-card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgb(0,0,0,0.15);
+    transition:0.3s;
+}
+
+.project-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 15px black;
+}
+
+.dark-mode .project-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 15px greenyellow;
+}
+
+
+footer{
+    background:maroon;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.dark-mode footer{
+    background :greenyellow;
+    color:black;
+    text-align:center;
+    padding:20px;
+}
+
+.dark-mode{
+    background:#121212;
+    color:white;
+}
+
+.dark-mode header{
+    background:greenyellow;
+    color:black;
+}
+.dark-mode nav a{
+    color:black;
+}
+.dark-mode nav a:hover{
+    color:gray;
+}
+
+.dark-mode h1{
+    color:black;
+}
+
+.dark-mode .project-card,
+.dark-mode .skill-card{
+    background:#1e1e1e;
+    color:white;
+}
+
+.dark-mode h2{
+    color:greenyellow;
+}
